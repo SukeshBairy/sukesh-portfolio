@@ -56,7 +56,7 @@ ol li:not(:last-child)::after{content:"";position:absolute;left:4px;top:1.35em;b
 .bt.on{opacity:1;visibility:visible;transform:none;transition-delay:.12s,.12s,0s}.bt.past{transform:translateY(-1.6rem)}
 #why ol,#why .bt{margin:0}#why .bt{left:1.25rem;right:1.25rem;top:66svh;text-align:center;display:block;padding:0}
 #why li.bt::before,#why li.bt::after{display:none}
-#why .bt{font:350 clamp(1.7rem,1.1rem + 2.1vw,3rem)/1.14 News,Georgia,serif;letter-spacing:-.02em;max-width:22em;margin-inline:auto;text-wrap:balance}
+#why .bt{font:350 clamp(2rem,1.3rem + 2.6vw,3.6rem)/1.1 News,Georgia,serif;letter-spacing:-.02em;max-width:22em;margin-inline:auto;text-wrap:balance}
 #why p.bt{font:400 clamp(1.14rem,1rem + .5vw,1.4rem)/1.5 Fig,sans-serif;letter-spacing:0;color:#dcd9e8;max-width:30em}
 #work h2{position:absolute;left:clamp(1.25rem,4vw,3.5rem);top:12svh;font-size:clamp(1.7rem,1.3rem + 1.2vw,2.4rem);color:#cfccdc}
 #work .bt{left:clamp(1.25rem,4vw,3.5rem);right:clamp(1.25rem,4vw,3.5rem);bottom:clamp(3rem,9svh,6rem);display:grid;gap:.8rem 3rem;text-shadow:0 0 16px #06060c}
@@ -64,6 +64,11 @@ ol li:not(:last-child)::after{content:"";position:absolute;left:4px;top:1.35em;b
 #work .bt span{color:#d6d3e2;font-size:1.14rem;max-width:26rem;align-self:end}
 @media(min-width:62rem){.mk.low{padding-bottom:7.5rem}#work .bt{grid-template-columns:1.7fr 1fr}}
 .tg{position:absolute;left:0;top:0;font-size:1rem;color:#e3e0ee;white-space:nowrap;opacity:0;transition:opacity .6s}.tg.on{opacity:1}
+#treks{height:460svh;background:none}#treks h2{position:absolute;inset:0;display:grid;place-content:center;text-align:center;padding:0 1.25rem;font-size:clamp(2.8rem,1.6rem + 5vw,6rem)}
+#treks figure{position:absolute;inset:0;margin:0;overflow:hidden;clip-path:circle(0% at 50% 58%)}#treks img{width:100%;height:100%;object-fit:cover;display:block;filter:brightness(.86) saturate(.92) contrast(1.04)}
+#treks figure::after{content:"";position:absolute;inset:0;background:linear-gradient(#06060cc4,#06060c55 34%,transparent 55%,#06060c66)}
+#treks figcaption{position:absolute;z-index:1;left:1.25rem;right:1.25rem;top:14svh;text-align:center;font:350 clamp(3rem,1.6rem + 6vw,7.4rem)/.95 News,Georgia,serif;letter-spacing:-.035em;text-shadow:0 2px 40px #06060c99;text-wrap:balance}
+.nogl #treks figure{position:relative;inset:auto;clip-path:none!important;margin:0 0 1rem;aspect-ratio:4/3}.nogl #treks h2{position:static;display:block;margin-bottom:2rem;padding:0}
 #juniors{align-items:flex-end;justify-content:center;text-align:center;min-height:130svh;padding-bottom:26svh}#juniors .t{width:min(100%,46rem)}#juniors .t>p{margin-inline:auto}
 @media(max-width:61.99rem){#story{height:500svh}#juniors{padding-top:0}#juniors .t{opacity:1!important}}
 .nogl .pin{height:auto!important;padding:5rem 1.25rem}.nogl .stg{position:static;height:auto;overflow:visible}.nogl .mk,.nogl .bt,.nogl #why h2,.nogl #work h2{position:static;opacity:1;visibility:visible;transform:none!important;margin:0 0 2rem!important}.nogl .tg{display:none}.nogl .sr{position:static;clip-path:none}
@@ -128,8 +133,9 @@ ol li:not(:last-child)::after{content:"";position:absolute;left:4px;top:1.35em;b
 <div class="mk say" data-u=".84"><p>Then I worked my way back.</p></div></div></section>
 
 <section id="why" class="pin" data-s="why"><div class="stg"><h2>I always ask <span class="sr">why.</span></h2>
-<p class="bt">I love coding, most of all when it solves something for someone. So I question the problem before I touch the code, and I stay open to changing course.</p><ol>
-<li class="bt">Reproduce the problem and trace it to the root cause</li><li class="bt">Weigh the trade-offs and pick the simplest design that solves it</li><li class="bt">Ship in small steps that are easy to test and roll back</li><li class="bt">Watch it in production and fix what I missed</li></ol></div></section>
+<ol>
+<li class="bt"><span class="sr">Why </span>do we have this issue?</li><li class="bt"><span class="sr">What </span>is the root cause?</li><li class="bt"><span class="sr">When </span>did it start?</li><li class="bt"><span class="sr">How </span>do we fix it for good?</li></ol>
+<p class="bt">I love coding, most of all when it solves something for someone. So I question the problem before I touch the code, and I stay open to changing course.</p></div></section>
 
 <section id="work" class="pin" data-s="net"><div class="stg"><h2>Things I’ve made</h2>
 <span class="tg" data-x="-1" data-y="-.66" aria-hidden="true">9 partners</span><span class="tg" data-x="0" data-y="-.31" aria-hidden="true">Platform</span><span class="tg" data-x="1" data-y="-.48" aria-hidden="true">2 banks</span>
@@ -147,6 +153,12 @@ ol li:not(:last-child)::after{content:"";position:absolute;left:4px;top:1.35em;b
 
 <section id="juniors" data-s="lamps"><div class="t"><h2>I like helping juniors grow.</h2><p>I help them understand the whole process, not just their task, so they can become better versions of themselves.</p></div></section>
 
+<section id="treks" class="pin" data-s="none"><div class="stg"><h2>The treks are real, too.</h2>
+<figure><img src="/images/treks/bandaje-ridge.jpg" alt="A trekker crossing a green hillside, with clouds rising against a cliff behind" loading="lazy" decoding="async" style="object-position:38% 100%"><figcaption>Bandaje</figcaption></figure>
+<figure><img src="/images/treks/bandaje-forest.jpg" alt="A misty forest stream running between dark rocks" loading="lazy" decoding="async" style="object-position:60% 60%"><figcaption>Bandaje</figcaption></figure>
+<figure><img src="/images/treks/gokarna.jpg" alt="Green headlands and black rocks along a grey sea" loading="lazy" decoding="async" style="object-position:60% 55%"><figcaption>Gokarna</figcaption></figure>
+<figure><img src="/images/treks/kumara-parvatha.jpg" alt="A small shrine built from stacked stones, with a bell above its opening" loading="lazy" decoding="async" style="object-position:50% 60%"><figcaption>Kumara Parvatha</figcaption></figure></div></section>
+
 <section id="away" data-s="peak"><div class="t"><h2>Away from the keyboard</h2><div class="rows">
 <button class="row" data-k="peak"><strong>Treks</strong><span>I spent a year as a trek lead. I also built an app for booking them.</span></button>
 <button class="row" data-k="ball"><strong>Football</strong><span>I play, and I support Arsenal. One of those is good for my heart rate.</span></button>
@@ -158,6 +170,8 @@ ol li:not(:last-child)::after{content:"";position:absolute;left:4px;top:1.35em;b
 <script>
 (()=>{
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)],calm=matchMedia('(prefers-reduced-motion:reduce)').matches,R=Math.random,PI=Math.PI,cos=Math.cos,sin=Math.sin;
+/* the question changes as you scroll, then comes back to why */
+const ask={why:'why',what:'what',when:'when',how:'how',because:'why'};
 let key='name',setKey=k=>{};
 const going=id=>{const e=document.getElementById(id),b=e.getBoundingClientRect();return Math.max(0,Math.min(1,-b.top/(b.height-innerHeight)))};
 const beats=(id,at)=>{const p=going(id);let n=0;while(n<at.length&&p>=at[n])n++;$$('#'+id+' .bt').forEach((e,i)=>{e.classList.toggle('on',i==n);e.classList.toggle('past',i<n)});return p};let step=-1;
@@ -230,12 +244,12 @@ const shapes={
  music:()=>{if(R()<.4){const a=PI*R(),b=R()*2*PI,r=.86+cos(b)*.07;return[cos(a)*r,sin(a)*r*1.05,sin(b)*.15,0]}const s=R()<.5?-1:1,p=cyl(.38,-.14,.14);return[s*.86+p[0],p[1]*1.2-.24,p[2],1]},
  sun:()=>{const p=orb(1);if(R()<.7)return[p[0]*.8,p[1]*.8,p[2]*.8,1];const a=R()*2*PI,r=1+Math.pow(R(),2)*.55;return[cos(a)*r,sin(a)*r,(R()-.5)*.1,.75]}};
 const word=(txt='Sukesh',tall=0,hot='')=>{const o=document.createElement('canvas');o.width=1200;o.height=360;const x=o.getContext('2d',{willReadFrequently:true});x.font='500 300px News,serif';x.letterSpacing='-10px';x.textAlign='center';x.textBaseline='alphabetic';x.fillText(txt,600,txt=='Sukesh'?262:tall?270:230);const xh=600+x.measureText(txt).width/2-(hot?x.measureText(hot).width:0),m=x.getImageData(0,0,1200,360).data,P=[];let a=1200,b=0,lo=360,hi=0;for(let Y=0;Y<360;Y+=2)for(let X=0;X<1200;X+=2)if(m[(Y*1200+X)*4+3]>128){P.push(X,Y);a=Math.min(a,X);b=Math.max(b,X);lo=Math.min(lo,Y);hi=Math.max(hi,Y)}
- return()=>{const i=(R()*P.length/2|0)*2,w=tall?hi-lo:b-a,m=txt=='Sukesh'?158:(lo+hi)/2;return[(P[i]+R()*2-(a+b)/2)/w*2,(m-P[i+1]-R()*2)/w*2,(R()-.5)*(tall?.3:.07),hot&&P[i]>xh?1:0]}};
-const made={},make=k=>{if(made[k])return made[k];const f=k=='name'?word():k=='why'?word('why?',0,'?'):k=='w12'?word('12',1):k=='w3'?(p=>()=>{const q=p();q[3]=1;return q})(word('3',1)):shapes[k],a=new Float32Array(N*4);for(let i=0;i<N;i++){const p=f();a[i*4]=p[0];a[i*4+1]=p[1];a[i*4+2]=p[2];a[i*4+3]=p[3]}return made[k]=a};
+ return()=>{const i=(R()*P.length/2|0)*2,w=tall>1?tall:tall?hi-lo:b-a,m=txt=='Sukesh'?158:tall>1?178:(lo+hi)/2;return[(P[i]+R()*2-(a+b)/2)/w*2,(m-P[i+1]-R()*2)/w*2,(R()-.5)*(tall==1?.3:.07),hot&&P[i]>xh?1:0]}};
+const made={},make=k=>{if(made[k])return made[k];const f=k=='name'?word():ask[k]?(p=>k=='because'?()=>{const q=p();q[3]=1;return q}:p)(word(ask[k],690)):k=='w12'?word('12',1):k=='w3'?(p=>()=>{const q=p();q[3]=1;return q})(word('3',1)):shapes[k],a=new Float32Array(N*4);for(let i=0;i<N;i++){const p=f();a[i*4]=p[0];a[i*4+1]=p[1];a[i*4+2]=p[2];a[i*4+3]=p[3]}return made[k]=a};
 const rnd=new Float32Array(N*4).map(R),from=new Float32Array(N*4);for(let i=0;i<N;i++){from[i*4]=(R()-.5)*9;from[i*4+1]=(R()-.5)*5;from[i*4+2]=(R()-.5)*5}
 const FV=g.createVertexArray();g.bindVertexArray(FV);const ba=buf(from,g.DYNAMIC_DRAW);att(F,'a');const bd=buf(make('name'),g.DYNAMIC_DRAW);att(F,'d');buf(rnd);att(F,'r');
-const pose={name:[0,0,.1],back:[0,0,0],why:[0,0,.12],net:[0,0,0],w12:[0,0,.3],w3:[0,0,.3],lamps:[0,0,0],field:[.6,.62,.25],bars:[-.42,.2,.22],leaf:[.1,.08,.5],blocks:[-.55,.42,.3],duo:[-.15,.08,.35],peak:[.3,.34,.35],ball:[.2,.2,1.2],gym:[-.36,.24,.22],music:[-.4,.1,.32],sun:[0,0,.2],none:[0,0,.1]},mid={name:1,back:1,why:1,net:1,w12:1,w3:1,lamps:1,leaf:1,blocks:1},
-bright={name:1.7,back:1.9,why:1.15,net:.85,w12:.8,w3:.8,lamps:.6,field:.8,bars:.45,leaf:.5,blocks:.32,duo:.32,peak:.42,ball:.62,gym:.5,music:.36,sun:.75,none:.13};
+const pose={name:[0,0,.1],back:[0,0,0],why:[0,0,.12],what:[0,0,.12],when:[0,0,.12],how:[0,0,.12],because:[0,0,.12],net:[0,0,0],w12:[0,0,.3],w3:[0,0,.3],lamps:[0,0,0],field:[.6,.62,.25],bars:[-.42,.2,.22],leaf:[.1,.08,.5],blocks:[-.55,.42,.3],duo:[-.15,.08,.35],peak:[.3,.34,.35],ball:[.2,.2,1.2],gym:[-.36,.24,.22],music:[-.4,.1,.32],sun:[0,0,.2],none:[0,0,.1]},mid={name:1,back:1,why:1,what:1,when:1,how:1,because:1,net:1,w12:1,w3:1,lamps:1,leaf:1,blocks:1},
+bright={name:1.7,back:1.9,why:1.15,what:1.15,when:1.15,how:1.15,because:1.1,net:.85,w12:.8,w3:.8,lamps:.6,field:.8,bars:.45,leaf:.5,blocks:.32,duo:.32,peak:.42,ball:.62,gym:.5,music:.36,sun:.75,none:.13};
 let hx=0,hy=0,hs=0,tx=0,ty=0,on=0,seen=0,ka=9,kx=0,ky=0;
 let W,H,asp,px,T1,B1,B2,B3,B4,qual=1,cur='name',prog1=0,rx=0,ry=0,sw=.1,al=.8,ox=0,oy=0,os=1,cam=0,sunv=0,mx=0,my=0,sx=0,sy=0,T=0,last=0,slow=0,cnt=0,dim=1,shade=0;
 const size=()=>{const d=Math.min(devicePixelRatio||1,small?2:1.5)*qual;W=Math.round(innerWidth*d);H=Math.round(cv.clientHeight*d);cv.width=W;cv.height=H;asp=W/H;px=d*(small?.92:1.08);[T1,B1,B2,B3,B4].forEach(t=>{if(t){g.deleteTexture(t.t);g.deleteFramebuffer(t.f)}});T1=target(W,H);const q=W>>2,r=H>>2;B1=target(q,r);B2=target(q,r);B3=target(q>>2,r>>2);B4=target(q>>2,r>>2)};
@@ -245,7 +259,7 @@ const px2=(x,y)=>[(x*2.41/5/asp+1)/2*innerWidth,(1-y*2.41/5)/2*cv.clientHeight];
 const mks=$$('.mk').map(e=>[e,+e.dataset.u]),tgs=$$('.tg').map(e=>[e,+e.dataset.x,+e.dataset.y]);
 const place=()=>{if(cur=='back'){const h=head();for(const[e,u]of mks){const[X,Y]=px2((u*2-1)*far()*2.07*asp+ox,ridge(u)+oy);e.style.transform='translate3d('+X.toFixed(1)+'px,'+Y.toFixed(1)+'px,0) translateY(-100%)';e.classList.toggle('on',e.classList.contains('big')||h>u-.07)}}
  for(const[e,x,y]of tgs){e.classList.toggle('on',cur=='net'&&prog1>.6);if(cur=='net'){const[X,Y]=px2(x*os+ox,y*os+oy);e.style.transform='translate3d('+X.toFixed(1)+'px,'+Y.toFixed(1)+'px,0) translate('+(x<0?-35:x>0?-65:-50)+'%,0)'}}};
-const lay=()=>{const wide=innerWidth>=992,hw=2.07*asp;if(cur=='name')return wide?[0,.42,Math.min(hw*.66,2.6)]:[0,.38,hw*.86];if(cur=='sun')return wide?[hw*.42,.3,.72]:[0,.98,.5];if(cur=='none')return[0,0,1];if(cur=='back')return[pan(),-.5,1];if(cur=='why')return[0,.3,wide?Math.min(hw*.6,2):hw*.84];if(cur=='net')return[0,.6,wide?Math.min(hw*.5,1.6):hw*.76];if(cur=='w12'||cur=='w3')return[0,.55,wide?1.02:.82];if(cur=='lamps')return[0,.75,wide?Math.min(hw*.74,2.5):hw*.86];if(cur=='leaf'||cur=='blocks')return[0,.55,wide?1.08:.78];const s=cur=='field'?.98:cur=='ball'?.92:cur=='back'?.95:1;return wide?[hw*.46,.02,Math.min(hw*.31,1.16)*s]:[0,.88,Math.min(hw*.66,.76)*s]};
+const lay=()=>{const wide=innerWidth>=992,hw=2.07*asp;if(cur=='name')return wide?[0,.42,Math.min(hw*.66,2.6)]:[0,.38,hw*.86];if(cur=='sun')return wide?[hw*.42,.3,.72]:[0,.98,.5];if(cur=='none')return[0,0,1];if(cur=='back')return[pan(),-.5,1];if(ask[cur])return[0,.3,wide?Math.min(hw*.6,2):hw*.84];if(cur=='net')return[0,.6,wide?Math.min(hw*.5,1.6):hw*.76];if(cur=='w12'||cur=='w3')return[0,.55,wide?1.02:.82];if(cur=='lamps')return[0,.75,wide?Math.min(hw*.74,2.5):hw*.86];if(cur=='leaf'||cur=='blocks')return[0,.55,wide?1.08:.78];const s=cur=='field'?.98:cur=='ball'?.92:cur=='back'?.95:1;return wide?[hw*.46,.02,Math.min(hw*.31,1.16)*s]:[0,.88,Math.min(hw*.66,.76)*s]};
 setKey=k=>{if(k==cur)return;const to=made[cur],p=prog1;for(let i=0;i<N;i++){const t=Math.max(0,Math.min(1,p*1.75-rnd[i*4]*.75)),e=t*t*t*(t*(t*6-15)+10);for(let j=0;j<4;j++)from[i*4+j]+=(to[i*4+j]-from[i*4+j])*e}
  g.bindBuffer(g.ARRAY_BUFFER,ba);g.bufferSubData(g.ARRAY_BUFFER,0,from);g.bindBuffer(g.ARRAY_BUFFER,bd);g.bufferSubData(g.ARRAY_BUFFER,0,make(k));cur=k;prog1=calm?1:0};
 const pass=(P,to,bind)=>{g.useProgram(P.p);g.bindFramebuffer(g.FRAMEBUFFER,to?to.f:null);g.viewport(0,0,to?to.w:W,to?to.h:H);bind();g.drawArrays(g.TRIANGLES,0,3)},tex=(u,t,i)=>{g.activeTexture(g.TEXTURE0+i);g.bindTexture(g.TEXTURE_2D,t.t);g.uniform1i(u,i)};
@@ -272,14 +286,16 @@ if(calm){const still=()=>{for(let i=0;i<3;i++)frame(3)};still();const sk=setKey;
 else{const loop=t=>{const dt=Math.min((t-last)/1000||.016,.12);last=t;frame(dt);if(cnt<90&&++cnt>20&&dt>.03)slow++;if(cnt==90){cnt++;if(slow>35){qual=.66;size()}}requestAnimationFrame(loop)};requestAnimationFrame(loop)}
 window.__run=(n,d)=>{for(let i=0;i<n;i++)frame(d)};
 /* prepare the other shapes while idle */
-let q=['back','why','net','w12','w3',...Object.keys(shapes)];const idle=()=>{if(q.length){make(q.shift());setTimeout(idle,60)}};setTimeout(idle,900);
+let q=['back','why','what','when','how','because','net','w12','w3',...Object.keys(shapes)];const idle=()=>{if(q.length){make(q.shift());setTimeout(idle,60)}};setTimeout(idle,900);
 return true};
 const start=()=>{let ok=false;try{ok=boot()}catch(e){console.error(e)}if(!ok)document.body.classList.add('nogl');look()};
 /* ---------- which part is on screen ---------- */
 const secs=$$('section'),chosen={};
-const look=()=>{const mid=innerHeight*.5;let b=secs[0];for(const s of secs)if(s.getBoundingClientRect().top<mid)b=s;beats('why',[.2,.4,.6,.8]);const pw=beats('work',[.24,.52,.76]),k=b.id=='work'?(pw<.24?'net':pw<.36?'w12':pw<.52?'w3':pw<.76?'leaf':'blocks'):chosen[b.id]||b.dataset.s;if(k!=key){key=k;setKey(k)}else setKey(k);
+const look=()=>{const mid=innerHeight*.5;let b=secs[0];for(const s of secs)if(s.getBoundingClientRect().top<mid)b=s;const pq=beats('why',[.2,.4,.6,.8]);const pw=beats('work',[.24,.52,.76]),k=b.id=='why'?Object.keys(ask)[Math.min(4,pq*5|0)]:b.id=='work'?(pw<.24?'net':pw<.36?'w12':pw<.52?'w3':pw<.76?'leaf':'blocks'):chosen[b.id]||b.dataset.s;if(k!=key){key=k;setKey(k)}else setKey(k);
  if(innerWidth<992)for(const s of secs){const t=s.querySelector('.t');if(!t||s.id=='dash'||s.id=='juniors')continue;const q=t.getBoundingClientRect(),z=(q.bottom-innerHeight*.3)/(innerHeight*.18);t.style.opacity=Math.max(0,Math.min(1,z))}};
-addEventListener('scroll',look,{passive:true});
+/* each photo opens like a torch beam as you scroll */
+const pics=$$('#treks figure'),still=matchMedia('(prefers-reduced-motion:reduce)').matches,open=()=>{const p=going('treks');pics.forEach((f,i)=>{let t=Math.max(0,Math.min(1,(p-.05-i*.23)/.17));if(still)t=t>0?1:0;const e=t*t*(3-2*t);f.style.clipPath='circle('+(e*112).toFixed(1)+'% at 50% 58%)';f.style.visibility=t>0?'visible':'hidden';f.firstChild.style.transform='scale('+(1.14-.14*e).toFixed(3)+')'})};
+addEventListener('scroll',look,{passive:true});addEventListener('scroll',open,{passive:true});addEventListener('resize',open);open();
 $$('.rows').forEach(r=>{const sec=r.closest('section'),bs=[...r.querySelectorAll('.row')],pick=b=>{bs.forEach(o=>{o.classList.toggle('on',o==b);o.setAttribute('aria-pressed',o==b)});chosen[sec.id]=b.dataset.k;look()};bs.forEach((b,i)=>{b.type='button';b.classList.toggle('on',!i);b.setAttribute('aria-pressed',!i);b.onclick=()=>pick(b);b.onpointerenter=e=>{if(e.pointerType=='mouse')pick(b)};b.onfocus=()=>pick(b)})});
 (document.fonts?Promise.race([document.fonts.load('500 40px News','Sukesh'),new Promise(r=>setTimeout(r,1500))]):Promise.resolve()).then(start,start);
 const tick=()=>$('#time').textContent='It’s '+new Date().toLocaleTimeString('en-US',{timeZone:'Asia/Kolkata',hour:'numeric',minute:'2-digit'}).toLowerCase()+' here in Bangalore.';tick();setInterval(tick,20000);
