@@ -64,14 +64,19 @@ ol li:not(:last-child)::after{content:"";position:absolute;left:4px;top:1.35em;b
 #work .bt span{color:#d6d3e2;font-size:1.14rem;max-width:26rem;align-self:end}
 @media(min-width:62rem){.mk.low{padding-bottom:7.5rem}#work .bt{grid-template-columns:1.7fr 1fr}}
 .tg{position:absolute;left:0;top:0;font-size:1rem;color:#e3e0ee;white-space:nowrap;opacity:0;transition:opacity .6s}.tg.on{opacity:1}
-#treks{height:460svh;background:none}#treks h2{position:absolute;inset:0;display:grid;place-content:center;text-align:center;padding:0 1.25rem;font-size:clamp(2.8rem,1.6rem + 5vw,6rem)}
-#treks figure{position:absolute;inset:0;margin:0;overflow:hidden;clip-path:circle(0% at 50% 58%)}#treks img{width:100%;height:100%;object-fit:cover;display:block;filter:brightness(.86) saturate(.92) contrast(1.04)}
-#treks figure::after{content:"";position:absolute;inset:0;background:linear-gradient(#06060cc4,#06060c55 34%,transparent 55%,#06060c66)}
-#treks figcaption{position:absolute;z-index:1;left:1.25rem;right:1.25rem;top:14svh;text-align:center;font:350 clamp(3rem,1.6rem + 6vw,7.4rem)/.95 News,Georgia,serif;letter-spacing:-.035em;text-shadow:0 2px 40px #06060c99;text-wrap:balance}
-.nogl #treks figure{position:relative;inset:auto;clip-path:none!important;margin:0 0 1rem;aspect-ratio:4/3}.nogl #treks h2{position:static;display:block;margin-bottom:2rem;padding:0}
+#treks{display:block;min-height:0;padding-block:8rem}#treks h2{font-size:clamp(2.2rem,1.4rem + 2.6vw,3.8rem)}#treks .btn{margin-top:1.8rem}
+#car{margin-top:2rem}#car[hidden]{display:none}.cr{display:flex;gap:1rem;overflow-x:auto;scroll-snap-type:x proximity;overscroll-behavior-x:contain;scrollbar-width:none;border-radius:14px}.cr::-webkit-scrollbar{display:none}
+.cr figure{flex:none;margin:0;scroll-snap-align:start}.cr img{display:block;height:min(54vw,max(10rem,40svh),19rem);width:auto;aspect-ratio:var(--a);object-fit:cover;border-radius:14px;background:#ffffff0d}.cr figcaption{margin-top:.6rem;color:#e3e0ee}
+.ar{display:flex;gap:.6rem;margin-top:1.1rem}.ar[hidden]{display:none}.ar button{width:2.9rem;height:2.9rem;border-radius:50%;border:1px solid #ffffff40;background:#06060c80;color:var(--fg);font:400 1.2rem/1 Fig,sans-serif;cursor:pointer;transition:opacity .2s,border-color .2s}.ar button:hover{border-color:#fff}.ar button[aria-disabled=true]{opacity:.35;cursor:default}
 #juniors{align-items:flex-end;justify-content:center;text-align:center;min-height:130svh;padding-bottom:26svh}#juniors .t{width:min(100%,46rem)}#juniors .t>p{margin-inline:auto}
 @media(max-width:61.99rem){#story{height:500svh}#juniors{padding-top:0}#juniors .t{opacity:1!important}}
 .nogl .pin{height:auto!important;padding:5rem 1.25rem}.nogl .stg{position:static;height:auto;overflow:visible}.nogl .mk,.nogl .bt,.nogl #why h2,.nogl #work h2{position:static;opacity:1;visibility:visible;transform:none!important;margin:0 0 2rem!important}.nogl .tg{display:none}.nogl .sr{position:static;clip-path:none}
+/* small buttons that open a photo or a clip */
+.pk{display:inline-flex;align-items:center;gap:.7rem;padding:.3rem 1.1rem .3rem .3rem;border:1px solid #ffffff38;border-radius:99px;background:#06060cb0;color:var(--fg);font:500 1rem/1 Fig,sans-serif;letter-spacing:0;text-shadow:none;cursor:pointer;transition:border-color .2s}.pk:hover{border-color:var(--lamp)}
+.pk i{position:relative;flex:none;width:2.5rem;height:2.5rem;border-radius:50%;overflow:hidden;background:#ffffff14}.pk img{display:block;width:100%;height:100%;object-fit:cover}.pk.vid i::after{content:"";position:absolute;inset:0;background:#06060c66}.pk.vid i::before{content:"";position:absolute;z-index:1;left:1rem;top:.8rem;border:.45rem solid transparent;border-left:.7rem solid #fff;border-right:0}
+.mk .pk{margin-top:1.2rem}.mk:not(.on) .pk{visibility:hidden}#why .bt .pk{display:flex;width:max-content;margin:1.2rem auto 0}.pks{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.6rem}
+@media(max-width:61.99rem) and (max-height:48rem){#why p.bt{top:59svh}}
+#lb{margin:auto;padding:0;border:0;background:none;color:var(--fg);max-width:92vw;max-height:96svh;text-align:center;overflow:hidden}#lb::backdrop{background:#06060ce6}#lb img,#lb video{display:block;margin:auto;width:auto;height:auto;max-width:92vw;max-height:76svh;border-radius:14px;background:#ffffff0d}#lb p{margin:.8rem 0}#lb .btn{margin:0 0 .5rem}
 /* dashboard */
 #dash{display:block;min-height:0;padding-block:6rem 9rem}
 #dash .t{width:min(100%,44rem)}
@@ -130,12 +135,12 @@ ol li:not(:last-child)::after{content:"";position:absolute;left:4px;top:1.35em;b
 <div class="mk low" data-u=".29"><b>2022</b><p>I left my job at TCS to become an intern at Spense. I wanted to build real products and learn faster.</p></div>
 <div class="mk" data-u=".475"><b>2023</b><p>Four months later, I was a software engineer. By July, I was a senior.</p></div>
 <div class="mk low" data-u=".66"><b>2024</b><p>I injured my ACL and had surgery.</p></div>
-<div class="mk say" data-u=".84"><p>Then I worked my way back.</p></div></div></section>
+<div class="mk say" data-u=".84"><p>Then I worked my way back.</p><button type="button" class="pk vid" data-src="/images/life/comeback.mp4" data-w="352" data-h="624" data-alt="A cable press in the gym" data-cap="Back in the gym after my ACL surgery"><i><img src="/images/life/comeback-s.jpg" alt="" width="40" height="40" loading="lazy"></i>Back in the gym</button></div></div></section>
 
 <section id="why" class="pin" data-s="why"><div class="stg"><h2>I always ask <span class="sr">why.</span></h2>
 <ol>
 <li class="bt"><span class="sr">Why </span>do we have this issue?</li><li class="bt"><span class="sr">What </span>is the root cause?</li><li class="bt"><span class="sr">When </span>did it start?</li><li class="bt"><span class="sr">How </span>do we fix it for good?</li></ol>
-<p class="bt">I love coding, most of all when it solves something for someone. So I question the problem before I touch the code, and I stay open to changing course.</p></div></section>
+<p class="bt">I love coding, most of all when it solves something for someone. So I question the problem before I touch the code, and I stay open to changing course.<button type="button" class="pk" data-src="/images/life/coding.jpg" data-w="960" data-h="1280" data-alt="Leaning in close to a laptop at an office desk, one hand on the face"><i><img src="/images/life/coding-s.jpg" alt="" width="40" height="40" loading="lazy"></i>Deep in code</button></p></div></section>
 
 <section id="work" class="pin" data-s="net"><div class="stg"><h2>Things I’ve made</h2>
 <span class="tg" data-x="-1" data-y="-.66" aria-hidden="true">9 partners</span><span class="tg" data-x="0" data-y="-.31" aria-hidden="true">Platform</span><span class="tg" data-x="1" data-y="-.48" aria-hidden="true">2 banks</span>
@@ -153,20 +158,26 @@ ol li:not(:last-child)::after{content:"";position:absolute;left:4px;top:1.35em;b
 
 <section id="juniors" data-s="lamps"><div class="t"><h2>I like helping juniors grow.</h2><p>I help them understand the whole process, not just their task, so they can become better versions of themselves.</p></div></section>
 
-<section id="treks" class="pin" data-s="none"><div class="stg"><h2>The treks are real, too.</h2>
-<figure><img src="/images/treks/bandaje-ridge.jpg" alt="A trekker crossing a green hillside, with clouds rising against a cliff behind" loading="lazy" decoding="async" style="object-position:38% 100%"><figcaption>Bandaje</figcaption></figure>
-<figure><img src="/images/treks/bandaje-forest.jpg" alt="A misty forest stream running between dark rocks" loading="lazy" decoding="async" style="object-position:60% 60%"><figcaption>Bandaje</figcaption></figure>
-<figure><img src="/images/treks/gokarna.jpg" alt="Green headlands and black rocks along a grey sea" loading="lazy" decoding="async" style="object-position:60% 55%"><figcaption>Gokarna</figcaption></figure>
-<figure><img src="/images/treks/kumara-parvatha.jpg" alt="A small shrine built from stacked stones, with a bell above its opening" loading="lazy" decoding="async" style="object-position:50% 60%"><figcaption>Kumara Parvatha</figcaption></figure></div></section>
+<section id="treks" data-s="none"><h2>The treks are real, too.</h2><button type="button" class="btn" id="see" aria-expanded="false" aria-controls="car">See the photos</button>
+<div id="car" hidden><div class="cr" tabindex="0" role="region" aria-label="Trek photos">
+<figure><img src="/images/treks/bandaje-ridge.jpg" alt="A trekker crossing a green hillside, with clouds rising against a cliff behind" loading="lazy" decoding="async" style="--a:535/399"><figcaption>Bandaje</figcaption></figure>
+<figure><img src="/images/treks/trek-view.jpg" alt="Sunbeams falling through dark trees onto a small waterfall" loading="lazy" decoding="async" style="--a:960/1280"><figcaption>Light through the trees</figcaption></figure>
+<figure><img src="/images/treks/bandaje-forest.jpg" alt="A misty forest stream running between dark rocks" loading="lazy" decoding="async" style="--a:535/374"><figcaption>Bandaje</figcaption></figure>
+<figure><img src="/images/treks/trek-enjoy.jpg" alt="Two people sitting on a huge fallen log, looking out into the forest" loading="lazy" decoding="async" style="--a:1280/960"><figcaption>A break on the trail</figcaption></figure>
+<figure><img src="/images/treks/gokarna.jpg" alt="Green headlands and black rocks along a grey sea" loading="lazy" decoding="async" style="--a:536/868"><figcaption>Gokarna</figcaption></figure>
+<figure><img src="/images/treks/kumara-parvatha.jpg" alt="A small shrine built from stacked stones, with a bell above its opening" loading="lazy" decoding="async" style="--a:534/402"><figcaption>Kumara Parvatha</figcaption></figure></div>
+<div class="ar"><button type="button" aria-label="Previous photo">←</button><button type="button" aria-label="Next photo">→</button></div></div></section>
 
 <section id="away" data-s="peak"><div class="t"><h2>Away from the keyboard</h2><div class="rows">
 <button class="row" data-k="peak"><strong>Treks</strong><span>I spent a year as a trek lead. I also built an app for booking them.</span></button>
 <button class="row" data-k="ball"><strong>Football</strong><span>I play, and I support Arsenal. One of those is good for my heart rate.</span></button>
 <button class="row" data-k="gym"><strong>Fitness</strong><span>I’m a bit of a freak about it.</span></button>
-<button class="row" data-k="music"><strong>Films, music and games</strong><span>How I switch off. Recommendations welcome.</span></button></div></div></section>
+<button class="row" data-k="music"><strong>Films, music and games</strong><span>How I switch off. Recommendations welcome.</span></button></div>
+<div class="pks"><button type="button" class="pk vid" data-src="/images/life/gym.mp4" data-w="464" data-h="832" data-alt="Dumbbell presses on a bench, with a spotter standing by"><i><img src="/images/life/gym-s.jpg" alt="" width="40" height="40" loading="lazy"></i>At the gym</button><button type="button" class="pk" data-src="/images/life/goa.jpg" data-w="960" data-h="1280" data-alt="Laughing in front of a mural of a cat wearing headphones"><i><img src="/images/life/goa-s.jpg" alt="" width="40" height="40" loading="lazy"></i>In Goa</button></div></div></section>
 
 <section id="hi" data-s="sun"><div class="t"><h2>You made it to sunrise. Say hi.</h2><a class="mail" href="mailto:sukeshbairy@gmail.com">sukeshbairy@gmail.com</a><div class="lk"><a href="https://www.linkedin.com/in/sukesh-bairy/">LinkedIn</a><a href="https://github.com/SukeshBairy">GitHub</a><a href="/Sukesh_Bairy_Resume.pdf" download>Download my resume</a></div><p id="time"></p></div></section>
 </main>
+<dialog id="lb" aria-label="Photo or video"><div id="lbm"></div><p></p><button type="button" class="btn">Close</button></dialog>
 <script>
 (()=>{
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)],calm=matchMedia('(prefers-reduced-motion:reduce)').matches,R=Math.random,PI=Math.PI,cos=Math.cos,sin=Math.sin;
@@ -293,9 +304,18 @@ const start=()=>{let ok=false;try{ok=boot()}catch(e){console.error(e)}if(!ok)doc
 const secs=$$('section'),chosen={};
 const look=()=>{const mid=innerHeight*.5;let b=secs[0];for(const s of secs)if(s.getBoundingClientRect().top<mid)b=s;const pq=beats('why',[.2,.4,.6,.8]);const pw=beats('work',[.24,.52,.76]),k=b.id=='why'?Object.keys(ask)[Math.min(4,pq*5|0)]:b.id=='work'?(pw<.24?'net':pw<.36?'w12':pw<.52?'w3':pw<.76?'leaf':'blocks'):chosen[b.id]||b.dataset.s;if(k!=key){key=k;setKey(k)}else setKey(k);
  if(innerWidth<992)for(const s of secs){const t=s.querySelector('.t');if(!t||s.id=='dash'||s.id=='juniors')continue;const q=t.getBoundingClientRect(),z=(q.bottom-innerHeight*.3)/(innerHeight*.18);t.style.opacity=Math.max(0,Math.min(1,z))}};
-/* each photo opens like a torch beam as you scroll */
-const pics=$$('#treks figure'),still=matchMedia('(prefers-reduced-motion:reduce)').matches,open=()=>{const p=going('treks');pics.forEach((f,i)=>{let t=Math.max(0,Math.min(1,(p-.05-i*.23)/.17));if(still)t=t>0?1:0;const e=t*t*(3-2*t);f.style.clipPath='circle('+(e*112).toFixed(1)+'% at 50% 58%)';f.style.visibility=t>0?'visible':'hidden';f.firstChild.style.transform='scale('+(1.14-.14*e).toFixed(3)+')'})};
-addEventListener('scroll',look,{passive:true});addEventListener('scroll',open,{passive:true});addEventListener('resize',open);open();
+/* one viewer for every photo and clip; nothing is downloaded until it opens */
+{const lb=$('#lb'),m=$('#lbm');for(const b of $$('.pk'))b.onclick=()=>{const d=b.dataset,v=b.classList.contains('vid'),e=document.createElement(v?'video':'img');e.width=d.w;e.height=d.h;
+ if(v){e.controls=e.muted=e.loop=e.playsInline=true;e.setAttribute('aria-label',d.alt)}else e.alt=d.alt;e.src=d.src;m.replaceChildren(e);$('#lb p').textContent=d.cap||b.textContent;lb.showModal();if(v&&!calm)e.play().catch(()=>{})};
+$('#lb .btn').onclick=()=>lb.close();lb.onclick=e=>{if(e.target==lb)lb.close()};lb.onclose=()=>{const v=$('#lb video');if(v){v.pause();v.removeAttribute('src');v.load()}m.replaceChildren()};
+for(const n of['wheel','touchmove'])lb.addEventListener(n,e=>e.preventDefault(),{passive:false})}
+/* trek photos: closed until someone asks for them */
+{const car=$('#car'),see=$('#see'),row=$('.cr'),bar=$('.ar'),[prev,next]=bar.children,end=()=>row.scrollWidth-row.clientWidth;
+const sync=()=>{bar.hidden=end()<4;prev.setAttribute('aria-disabled',row.scrollLeft<4);next.setAttribute('aria-disabled',row.scrollLeft>end()-4)};
+const go=d=>{const at=[...row.children].map(f=>Math.min(end(),f.offsetLeft-row.firstElementChild.offsetLeft)),x=row.scrollLeft,to=d>0?at.find(v=>v>x+4):at.reverse().find(v=>v<x-4);if(to!=null)row.scrollTo({left:to,behavior:calm?'auto':'smooth'})};
+prev.onclick=()=>go(-1);next.onclick=()=>go(1);row.addEventListener('scroll',sync,{passive:true});addEventListener('resize',sync);
+see.onclick=()=>{const show=car.hidden;car.hidden=!show;see.setAttribute('aria-expanded',show);see.textContent=show?'Hide the photos':'See the photos';if(show){sync();car.scrollIntoView({block:'nearest',behavior:calm?'auto':'smooth'})}look()}}
+addEventListener('scroll',look,{passive:true});
 $$('.rows').forEach(r=>{const sec=r.closest('section'),bs=[...r.querySelectorAll('.row')],pick=b=>{bs.forEach(o=>{o.classList.toggle('on',o==b);o.setAttribute('aria-pressed',o==b)});chosen[sec.id]=b.dataset.k;look()};bs.forEach((b,i)=>{b.type='button';b.classList.toggle('on',!i);b.setAttribute('aria-pressed',!i);b.onclick=()=>pick(b);b.onpointerenter=e=>{if(e.pointerType=='mouse')pick(b)};b.onfocus=()=>pick(b)})});
 (document.fonts?Promise.race([document.fonts.load('500 40px News','Sukesh'),new Promise(r=>setTimeout(r,1500))]):Promise.resolve()).then(start,start);
 const tick=()=>$('#time').textContent='It’s '+new Date().toLocaleTimeString('en-US',{timeZone:'Asia/Kolkata',hour:'numeric',minute:'2-digit'}).toLowerCase()+' here in Bangalore.';tick();setInterval(tick,20000);
